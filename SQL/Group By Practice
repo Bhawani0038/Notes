@@ -1,0 +1,39 @@
+CREATE DATABASE sales_practice;
+
+USE sales_practice;
+
+CREATE TABLE product_sales (
+    sale_id INT PRIMARY KEY,
+    product_name VARCHAR(100),
+    category_name VARCHAR(100),
+    subcategory_name VARCHAR(100),
+    sales DECIMAL(10,2),
+    quantity_sold INT,
+    price DECIMAL(10,2)
+);
+
+
+INSERT INTO product_sales
+(sale_id, product_name, category_name, subcategory_name,
+ sales, quantity_sold, price)
+VALUES
+(1, 'Laptop', 'Electronics', 'Computers', 60000, 2, 30000),
+(2, 'Laptop', 'Electronics', 'Computers', 90000, 3, 30000),
+(3, 'Laptop', 'Electronics', 'Computers', 30000, 1, 30000),
+(4, 'Mouse', 'Electronics', 'Accessories', 5000, 10, 500),
+(5, 'Mouse', 'Electronics', 'Accessories', 7500, 15, 500),
+(6, 'Keyboard', 'Electronics', 'Accessories', 12000, 10, 1200),
+(7, 'Keyboard', 'Electronics', 'Accessories', 18000, 15, 1200),
+(8, 'Mobile', 'Electronics', 'Smartphones', 40000, 2, 20000),
+(9, 'Mobile', 'Electronics', 'Smartphones', 100000, 5, 20000),
+(10, 'Mobile', 'Electronics', 'Smartphones', 60000, 3, 20000),
+(11, 'Shirt', 'Clothing', 'Mens Wear', 10000, 10, 1000),
+(12, 'Shirt', 'Clothing', 'Mens Wear', 15000, 15, 1000),
+(13, 'Jeans', 'Clothing', 'Mens Wear', 12000, 6, 2000),
+(14, 'Jeans', 'Clothing', 'Mens Wear', 20000, 10, 2000),
+(15, 'Dress', 'Clothing', 'Womens Wear', 18000, 6, 3000),
+(16, 'Dress', 'Clothing', 'Womens Wear', 24000, 8, 3000),
+(17, 'Shoes', 'Footwear', 'Sports Shoes', 15000, 5, 3000),
+(18, 'Shoes', 'Footwear', 'Sports Shoes', 30000, 10, 3000),
+(19, 'Sandals', 'Footwear', 'Casual Footwear', 8000, 4, 2000),
+(20, 'Sandals', 'Footwear', 'Casual Footwear', 16000, 8, 2000);
