@@ -767,14 +767,3 @@ SHOW FULL TABLES;
 If you want a complete reset, run `bike_store_full.sql` again. It rebuilds the database from scratch.
 
 ---
-
-## What to learn next
-
-After this tutorial, these are natural next steps:
-
-1. **Normalization:** the rules of good table design (1NF, 2NF, 3NF).
-2. **Query optimization:** go deeper into `EXPLAIN`, the slow query log, covering indexes.
-3. **Users and permissions:** `CREATE USER`, `GRANT`, role-based access.
-4. **Backup and restore:** `mysqldump`, `mysql < file.sql`.
-5. **Connecting MySQL to code:** Python (`mysql-connector`, SQLAlchemy, `pandas.read_sql`) or Node.js.
-6. **JSON columns, full-text search, partitioning** (advanced).
